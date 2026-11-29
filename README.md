@@ -1,17 +1,17 @@
-Course Catalog
+# Course Catalog
 
-About the Project
+#About the Project
 
 This is a simple course catalog website developed using Laravel. Students can browse available courses, view their details, and see who teaches each course.
 
-Features
+## Features
 
 * View all available courses.
 * View course details and instructor information.
 * Reusable course cards.
 * Responsive website design.
 
-Technologies Used
+## Technologies Used
 
 * Laravel 12
 * PHP
@@ -19,7 +19,7 @@ Technologies Used
 * Blade
 * HTML and CSS
 
-How to Run the Project
+## How to Run the Project
 
 1. Download or clone the project.
 2. Open the project folder in the terminal.
@@ -36,14 +36,14 @@ How to Run the Project
     php artisan serve
 9. Open http://127.0.0.1:8000/courses in your browser.
 
-Database
+## Database
 
 The database contains three instructors and ten courses after seeding. Each instructor can teach multiple courses, and each course belongs to one instructor.
 
-Laravel Request Lifecycle
+## Laravel Request Lifecycle
 
 [When a user opens the sourses page Laravel will receives the request and sends it to the correct controller through the route. The controller uses the model to get the data from the database. Then the data is passed to the Blade view, and the page is displayed to the user.]
 
-AI Usage
+## AI Usage
 
 ChatGPT was used to help with coding, project setup, and troubleshooting.
