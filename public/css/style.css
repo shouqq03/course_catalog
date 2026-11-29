@@ -1,0 +1,154 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f1f7;
+    color: #45414d;
+}
+
+header {
+    background-color: #65547e;
+    padding: 20px 6%;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.container {
+    max-width: 1150px;
+    margin: auto;
+    padding: 40px 25px;
+    min-height: 85vh;
+}
+
+.page-heading {
+    margin-bottom: 35px;
+}
+
+.page-heading h1 {
+    color: #514263;
+    font-size: 34px;
+    margin-bottom: 10px;
+}
+
+.page-heading p {
+    color: #77717e;
+}
+
+.course-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.course-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid #e1dce8;
+    border-top: 4px solid #b9a5db;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+    display: flex;
+    flex-direction: column;
+}
+
+.course-card h2 {
+    font-size: 21px;
+    color: #514263;
+    margin-top: 0;
+}
+
+.course-card p {
+    line-height: 1.6;
+}
+
+.instructor {
+    font-size: 14px;
+    color: #77717e;
+}
+
+.btn {
+    display: block;
+    background-color: #e9e0f5;
+    color: #65547e;
+    padding: 12px;
+    border-radius: 7px;
+    text-decoration: none;
+    text-align: center;
+    font-weight: bold;
+    margin-top: auto;
+}
+
+.btn:hover {
+    background-color: #65547e;
+    color: white;
+}
+
+.course-details {
+    background-color: white;
+    padding: 35px;
+    border-radius: 12px;
+    border-top: 4px solid #b9a5db;
+    max-width: 800px;
+    margin: auto;
+}
+
+.course-details h1 {
+    color: #514263;
+}
+
+.course-details p {
+    line-height: 1.7;
+}
+
+.back-link {
+    color: #65547e;
+    text-decoration: none;
+}
+
+.instructor-info {
+    background-color: #f3f1f7;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 25px;
+}
+
+footer {
+    background-color: #e5e1eb;
+    color: #65547e;
+    text-align: center;
+    padding: 15px;
+    font-size: 14px;
+}
+
+@media (max-width: 900px) {
+    .course-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .course-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .page-heading h1 {
+        font-size: 27px;
+    }
+}
