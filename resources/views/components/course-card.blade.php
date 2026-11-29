@@ -1,17 +1,51 @@
 @props(['course'])
 
+@php
+    $icons = [
+        'Software Engineering' => '💻',
+        'Web Development' => '🌐',
+        'Software Testing' => '🔍',
+        'Database Systems' => '🗂️',
+        'Artificial Intelligence' => '🤖',
+        'Python Programming' => '🐍',
+        'Data Structures' => '📊',
+        'Cybersecurity' => '🔐',
+        'Computer Networks' => '📡',
+        'Operating Systems' => '⚙️'
+    ];
+@endphp
+
 <div class="course-card">
 
-    <h2>{{ $course->title }}</h2>
+    <div class="course-cover">
+        <span class="course-tag">Computer Science</span>
 
-    <p>{{ $course->description }}</p>
+        <div class="course-icon">
+            {{ $icons[$course->title] ?? '📚' }}
+        </div>
+    </div>
 
-    <p class="instructor">
-        Instructor: {{ $course->instructor->name }}
-    </p>
+    <div class="card-content">
 
-    <a href="{{ route('courses.show', $course->id) }}" class="btn">
-        View Details
-    </a>
+        <h2>{{ $course->title }}</h2>
+
+        <p>{{ $course->description }}</p>
+
+        <div class="instructor">
+            <div class="avatar">
+                {{ substr($course->instructor->name, 0, 1) }}
+            </div>
+
+            <div>
+                <small>Instructor</small>
+                <span>{{ $course->instructor->name }}</span>
+            </div>
+        </div>
+
+        <a href="{{ route('courses.show', $course->id) }}" class="btn">
+            Explore Course &rarr;
+        </a>
+
+    </div>
 
 </div>
